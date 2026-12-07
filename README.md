@@ -31,7 +31,7 @@ An end-to-end **Bronze → Silver → Gold** e-commerce data pipeline and analyt
 - **Language:** Python 3
 - **Data Wrangling & Statistics:** Pandas, NumPy (vectorized masking, IQR outlier flagging)
 - **Storage & Query Engine:** Apache Parquet (`pyarrow`), DuckDB (in-process OLAP SQL)
-- **Visualization:** Matplotlib, Seaborn
+- **BI & Visualization:** Power BI (DAX, Star Schema), Matplotlib, Seaborn
 
 ---
 
@@ -52,6 +52,9 @@ An end-to-end **Bronze → Silver → Gold** e-commerce data pipeline and analyt
 ---
 
 ## 📈 Visual Reports
+
+### Interactive Power BI Executive Dashboard
+![Power BI Executive Dashboard](reports/powerbi_dashboard.png)
 
 ### Executive Analytics Dashboard
 ![Executive Dashboard](reports/executive_dashboard.png)
