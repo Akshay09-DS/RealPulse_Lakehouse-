@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 
+np.random.seed(42)
 catalog = pd.DataFrame({
     "prod_name": ["Laptop", "Phone", "Headphones", "Desk", "Chair",
                   "Notebook", "Pen"],
@@ -40,8 +41,8 @@ def generate_raw_orders(filepath, n=50000):
         "prod_name": catalog["prod_name"].to_numpy()[product_indices],
         "category": catalog["category"].to_numpy()[product_indices],
         "price": catalog["price"].to_numpy()[product_indices],
-        "qty": np.random.randint(-10, 10, size=n),
-        "status": np.random.choice(["Completed", "Cancelled", "returned"], size=n),
+        "qty": np.where(np.random.rand(n) < 0.03, -1, np.random.randint(1, 6, size=n)),
+        "status": np.random.choice(["Completed", "Cancelled", "returned"], size=n, p=[0.85, 0.10, 0.05]),
     })
     return columns.to_csv(filepath, index=False)
 
