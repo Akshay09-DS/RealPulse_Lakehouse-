@@ -54,13 +54,13 @@ An end-to-end **Bronze → Silver → Gold** e-commerce data pipeline and analyt
 ## 📈 Visual Reports
 
 ### Interactive Power BI Executive Dashboard
-![Power BI Executive Dashboard](reports/powerbi_dashboard.png)
+![Power BI Executive Dashboard](powerbi_dashboard.png)
 
 ### Executive Analytics Dashboard
-![Executive Dashboard](reports/executive_dashboard.png)
+![Executive Dashboard](executive_dashboard.png)
 
 ### Order Revenue Distribution & Outlier Analysis
-![Revenue Distribution](reports/revenue_distribution.png)
+![Revenue Distribution](revenue_distribution.png)
 
 ---
 
